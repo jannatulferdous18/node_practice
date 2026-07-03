@@ -1,0 +1,53 @@
+# Node.js dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+# Ignore all .env files in any directory
+**/.env
+
+# Optional: Ignore other common environment config formats
+**/.env.*
+
+# But allow a sample env file if needed for documentation
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: Ignore coverage or test output
+coverage/
+test-output/
+
+# Optional: Ignore database or upload folders
+uploads/
+*.sqlite
+*.db
+
+# Optional: PM2 logs
+pids/
+*.pid
+*.seed
+*.pid.lock
